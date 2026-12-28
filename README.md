@@ -15,7 +15,7 @@
 
 # EXCELLENT MASHEGO
 
-### `root@MAEX` // `DE_NIGHT_SHEPERD`
+### `root@MAEX` // `DE_NIGHT_SHEPHERD`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=900&color=00FF41&center=true&vCenter=true&width=750&lines=%3E+FULL-STACK+DEVELOPER;%3E+DATA+SCIENCE+%2B+ARTIFICIAL+INTELLIGENCE;%3E+CERTIFIED+IN+CYBERSECURITY;%3E+BLOCKCHAIN+%2B+WEB3;%3E+BUILDING+MAEX+AMBIENT+AI;%3E+AUTHOR+%2F%2F+NOVELS+%2B+POEMS+%2B+SHORT+STORIES;%3E+IDEAS+INTO+SYSTEMS._" alt="Animated developer introduction"/>
 
@@ -29,9 +29,9 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=DE-night-sheperd&label=PROFILE%20VISITORS&color=00FF41&style=for-the-badge" alt="Profile visitors"/>
-<img src="https://img.shields.io/github/followers/DE-night-sheperd?label=FOLLOWERS&style=for-the-badge&logo=github&color=00FF41&labelColor=000000" alt="Followers"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDE-night-sheperd&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&logo=github&color=00FF41&labelColor=000000" alt="Public repositories"/>
+<img src="https://komarev.com/ghpvc/?username=DE-night-shepherd&label=PROFILE%20VISITORS&color=00FF41&style=for-the-badge" alt="Profile visitors"/>
+<img src="https://img.shields.io/github/followers/DE-night-shepherd?label=FOLLOWERS&style=for-the-badge&logo=github&color=00FF41&labelColor=000000" alt="Followers"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDE-night-shepherd&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&logo=github&color=00FF41&labelColor=000000" alt="Public repositories"/>
 
 </div>
 
@@ -40,7 +40,7 @@
 <div align="center">
 
 <a href="https://denightsheprdsite.onrender.com/">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:F59E0B,100:EF4444&text=DE_NIGHT_SHEPRD%20(PTY)%20LTD&fontSize=34&fontColor=000000" width="100%" alt="De_Night_Sheprd (Pty) Ltd"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:F59E0B,100:EF4444&text=DE_NIGHT_SHEPRD%20(PTY)%20LTD&fontSize=34&fontColor=000000" width="100%" alt="De_Night_Shepherd (Pty) Ltd"/>
 </a>
 
 <a href="https://denightsheprdsite.onrender.com/">
