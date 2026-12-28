@@ -17,7 +17,7 @@
 
 ### `root@MAEX` // `DE_NIGHT_SHEPERD`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=900&color=00FF41&center=true&vCenter=true&width=750&lines=%3E+FULL-STACK+DEVELOPER;%3E+DATA+SCIENCE+%2B+ARTIFICIAL+INTELLIGENCE;%3E+CERTIFIED+IN+CYBERSECURITY;%3E+BLOCKCHAIN+%2B+WEB3;%3E+BUILDING+MAEX+AMBIENT+AI;%3E+IDEAS+INTO+SYSTEMS._" alt="Animated developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=900&color=00FF41&center=true&vCenter=true&width=750&lines=%3E+FULL-STACK+DEVELOPER;%3E+DATA+SCIENCE+%2B+ARTIFICIAL+INTELLIGENCE;%3E+CERTIFIED+IN+CYBERSECURITY;%3E+BLOCKCHAIN+%2B+WEB3;%3E+BUILDING+MAEX+AMBIENT+AI;%3E+AUTHOR+%2F%2F+NOVELS+%2B+POEMS+%2B+SHORT+STORIES;%3E+IDEAS+INTO+SYSTEMS._" alt="Animated developer introduction"/>
 
 <br/>
 
@@ -72,6 +72,9 @@ maex@de_night_sheprd:~$ ./status.sh
 [+] building : MAEX Ambient AI
 [+] mode     : learn, build, secure
 [+] company  : open for enquiries
+
+maex@de_night_sheprd:~$ ls ./writing
+novels/   poems/   short_stories/
 ~~~
 
 I don't want to limit myself to using technology. I want to understand how it works, challenge its limitations, and create systems that solve meaningful problems.
@@ -136,6 +139,10 @@ Authorised labs, security challenges, reconnaissance, cryptography, web security
 
 <div align="center">
 
+<img src="https://media.giphy.com/media/3o7qDEq2bMbcbPRQ2c/giphy.gif" width="350" alt="Mic drop animation"/>
+
+<br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=00FF41&center=true&vCenter=true&width=750&lines=RECON...;ANALYSE...;TEST...;UNDERSTAND...;DEFEND." alt="Recon, analyse, test, understand, defend"/>
 
 </div>
@@ -159,6 +166,14 @@ Authorised labs, security challenges, reconnaissance, cryptography, web security
 | Defensive Security | Monitoring, threat modelling, incident response |
 
 > **My rule: understand the weakness, respect the boundary, improve the defence.**
+
+---
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=2000&color=00FF41&vCenter=true&width=700&lines=%24+THE+AUTHOR" alt="The Author"/>
+
+I'm also an **author**. I write **novels**, **poems** and **short stories**. When I'm not writing code, I'm writing worlds.
+
+`NOVELS` · `POETRY` · `SHORT STORIES`
 
 ---
 
