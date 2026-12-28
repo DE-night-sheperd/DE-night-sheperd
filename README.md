@@ -30,6 +30,9 @@
 <a href="https://excellentmashegoportfolio.vercel.app">
 <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
+<a href="https://denightsheprdsite.onrender.com/">
+<img src="https://img.shields.io/badge/COMPANY-OPEN%20FOR%20ENQUIRIES-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Company website - open for enquiries"/>
+</a>
 <a href="https://wa.me/27699636266">
 <img src="https://img.shields.io/badge/WHATSAPP-CONTACT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
 </a>
@@ -302,6 +305,22 @@ I'm interested in the engineering behind decentralised applications, smart contr
 
 ---
 
+## `MY COMPANY // OPEN FOR ENQUIRIES`
+
+<div align="center">
+
+**We're open for enquiries. Tell us what you need built, secured, fixed, or taught.**
+
+`CONSULTATIONS` · `AI & MACHINE LEARNING` · `CYBERSECURITY` · `NETWORKING` · `NETWORK MAINTENANCE & INFRASTRUCTURE` · `PRIVATE TUTORING (PROGRAMMING & SCIENCES)`
+
+<a href="https://denightsheprdsite.onrender.com/">
+<img src="https://img.shields.io/badge/VISIT%20OUR%20WEBSITE-ENQUIRE%20NOW-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit our company website"/>
+</a>
+
+</div>
+
+---
+
 ## `09 // ESTABLISH CONNECTION`
 
 <div align="center">
@@ -316,6 +335,9 @@ I'm interested in the engineering behind decentralised applications, smart contr
 </a>
 <a href="https://excellentmashegoportfolio.vercel.app">
 <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel" alt="Portfolio"/>
+</a>
+<a href="https://denightsheprdsite.onrender.com/">
+<img src="https://img.shields.io/badge/COMPANY-ENQUIRE-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Company website"/>
 </a>
 <a href="https://wa.me/27699636266">
 <img src="https://img.shields.io/badge/WHATSAPP-CONTACT-25D366?style=for-the-badge&logo=whatsapp" alt="WhatsApp"/>
