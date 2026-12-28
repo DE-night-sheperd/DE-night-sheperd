@@ -61,6 +61,34 @@
 
 </div>
 
+<div align="center">
+
+<a href="https://denightsheprdsite.onrender.com/">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:F59E0B,100:EF4444&text=OUR%20COMPANY&fontSize=42&fontColor=FFFFFF" width="100%" alt="Our company"/>
+</a>
+
+<a href="https://denightsheprdsite.onrender.com/">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=28&pause=1000&color=F59E0B&center=true&vCenter=true&width=800&height=70&lines=WE+ARE+OPEN+FOR+ENQUIRIES;CYBERSECURITY+%7C+AI+%7C+NETWORKING;CONSULTATIONS+%7C+PRIVATE+TUTORING" alt="We are open for enquiries"/>
+</a>
+
+</div>
+
+> [!IMPORTANT]
+> ### 🚀 𝗪𝗘 𝗔𝗥𝗘 𝗢𝗣𝗘𝗡 𝗙𝗢𝗥 𝗘𝗡𝗤𝗨𝗜𝗥𝗜𝗘𝗦
+> **Consultations · AI & Machine Learning · Cybersecurity · Networking · Network Maintenance & Infrastructure · Private Tutoring (Programming & Sciences)**
+>
+> ### 👉 [**VISIT OUR WEBSITE AND ENQUIRE NOW**](https://denightsheprdsite.onrender.com/)
+
+<div align="center">
+
+<a href="https://denightsheprdsite.onrender.com/">
+<img src="https://img.shields.io/badge/ENQUIRE%20NOW-CLICK%20HERE-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" height="45" alt="Enquire now"/>
+</a>
+
+</div>
+
+---
+
 ## `01 // WHOAMI`
 
 I'm **Excellent Mashego**, a **certified cybersecurity professional**, Data Science student, and self-taught developer. I completed my cybersecurity internship with **Networkwalks**, and I work where software engineering, artificial intelligence, security, and blockchain intersect.
@@ -302,22 +330,6 @@ I'm interested in the engineering behind decentralised applications, smart contr
 - Explore data science, machine learning, and computer vision.
 - Learn more about blockchain infrastructure and smart-contract security.
 - Contribute to projects that make technical knowledge more accessible.
-
----
-
-## `MY COMPANY // OPEN FOR ENQUIRIES`
-
-<div align="center">
-
-**We're open for enquiries. Tell us what you need built, secured, fixed, or taught.**
-
-`CONSULTATIONS` · `AI & MACHINE LEARNING` · `CYBERSECURITY` · `NETWORKING` · `NETWORK MAINTENANCE & INFRASTRUCTURE` · `PRIVATE TUTORING (PROGRAMMING & SCIENCES)`
-
-<a href="https://denightsheprdsite.onrender.com/">
-<img src="https://img.shields.io/badge/VISIT%20OUR%20WEBSITE-ENQUIRE%20NOW-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit our company website"/>
-</a>
-
-</div>
 
 ---
 
