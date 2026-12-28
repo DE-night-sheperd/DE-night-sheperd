@@ -64,7 +64,7 @@
 <div align="center">
 
 <a href="https://denightsheprdsite.onrender.com/">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:F59E0B,100:EF4444&text=OUR%20COMPANY&fontSize=42&fontColor=FFFFFF" width="100%" alt="Our company"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:F59E0B,100:EF4444&text=DE_NIGHT_SHEPRD%20(PTY)%20LTD&fontSize=34&fontColor=FFFFFF" width="100%" alt="De_Night_Sheprd (Pty) Ltd"/>
 </a>
 
 <a href="https://denightsheprdsite.onrender.com/">
@@ -74,7 +74,7 @@
 </div>
 
 > [!IMPORTANT]
-> ###  𝗪𝗘 𝗔𝗥𝗘 𝗢𝗣𝗘𝗡 𝗙𝗢𝗥 𝗘𝗡𝗤𝗨𝗜𝗥𝗜𝗘𝗦
+> ### 🚀 𝗪𝗘 𝗔𝗥𝗘 𝗢𝗣𝗘𝗡 𝗙𝗢𝗥 𝗘𝗡𝗤𝗨𝗜𝗥𝗜𝗘𝗦
 > **Consultations · AI & Machine Learning · Cybersecurity · Networking · Network Maintenance & Infrastructure · Private Tutoring (Programming & Sciences)**
 >
 > ### 👉 [**VISIT OUR WEBSITE AND ENQUIRE NOW**](https://denightsheprdsite.onrender.com/)
@@ -91,7 +91,7 @@
 
 ## `01 // WHOAMI`
 
-I'm **Excellent Mashego**, a **certified cybersecurity professional**, Data Science student, and self-taught developer. I completed my cybersecurity internship with **Networkwalks**, and I work where software engineering, artificial intelligence, security, and blockchain intersect.
+I'm **Excellent Mashego**, **Founder and CEO of De_Night_Sheprd (Pty) Ltd**, a **certified cybersecurity professional**, Data Science student, and self-taught developer. I completed my cybersecurity internship with **Networkwalks**, and I work where software engineering, artificial intelligence, security, and blockchain intersect.
 
 I don't want to limit myself to using technology. I want to understand how it works, challenge its limitations, and create systems that solve meaningful problems.
 
