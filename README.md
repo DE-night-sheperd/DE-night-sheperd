@@ -1,4 +1,3 @@
-
 <!-- =========================================================
      MAEX | EXCELLENT MASHEGO
      GITHUB PROFILE README
@@ -8,13 +7,17 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,25:0F172A,55:164E63,80:0891B2,100:7C3AED&text=MAEX&fontSize=90&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=ENGINEER%20YOUR%20OWN%20REALITY&descSize=16&descAlignY=58" width="100%" alt="MAEX animated cyberpunk header"/>
 
+<a href="https://www.buymeacoffee.com/DE-night-sheperd">
+<img align="left" src="https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-SUPPORT-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"/>
+</a>
+
 <img src="https://photos.fife.usercontent.google.com/pw/AP1GczM2zBSsI6DQXEGZbn3hkxLMIPVG113ExCo_d6-Gogacdm83KHGn158MVQ=w701-h935-s-no?authuser=0" width="190" alt="Excellent Mashego profile photo"/>
 
 # EXCELLENT MASHEGO
 
 ### `MAEX` // `DE_NIGHT_SHEPERD`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=900&color=00F5FF&center=true&vCenter=true&width=750&lines=FULL-STACK+DEVELOPER;DATA+SCIENCE+%2B+ARTIFICIAL+INTELLIGENCE;CYBERSECURITY+%2B+ETHICAL+HACKING;BLOCKCHAIN+%2B+WEB3;BUILDING+MAEX+AMBIENT+AI;IDEAS+INTO+SYSTEMS.+SYSTEMS+INTO+IMPACT." alt="Animated developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=900&color=00F5FF&center=true&vCenter=true&width=750&lines=FULL-STACK+DEVELOPER;DATA+SCIENCE+%2B+ARTIFICIAL+INTELLIGENCE;CERTIFIED+IN+CYBERSECURITY;BLOCKCHAIN+%2B+WEB3;BUILDING+MAEX+AMBIENT+AI;IDEAS+INTO+SYSTEMS.+SYSTEMS+INTO+IMPACT." alt="Animated developer introduction"/>
 
 <br/>
 
@@ -26,9 +29,6 @@
 </a>
 <a href="https://excellentmashegoportfolio.vercel.app">
 <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.buymeacoffee.com/DE-night-sheperd">
-<img src="https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-SUPPORT-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"/>
 </a>
 <a href="https://wa.me/27699636266">
 <img src="https://img.shields.io/badge/WHATSAPP-CONTACT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
@@ -60,7 +60,7 @@
 
 ## `01 // WHOAMI`
 
-I'm **Excellent Mashego**, a Data Science student, self-taught developer, and technology enthusiast fascinated by what happens when software engineering, artificial intelligence, cybersecurity, and blockchain intersect.
+I'm **Excellent Mashego**, a **certified cybersecurity professional**, Data Science student, and self-taught developer. I completed my cybersecurity internship with **Networkwalks**, and I work where software engineering, artificial intelligence, security, and blockchain intersect.
 
 I don't want to limit myself to using technology. I want to understand how it works, challenge its limitations, and create systems that solve meaningful problems.
 
@@ -125,9 +125,9 @@ An experimental AI companion focused on local intelligence, privacy-conscious as
 
 <img src="https://img.shields.io/badge/04-CYBERSECURITY%20LABS-F43F5E?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Cybersecurity labs"/>
 
-### Cybersecurity Research & Labs
+### Cybersecurity — Certified Practice & Labs
 
-Hands-on learning through authorised labs, Linux environments, security challenges, reconnaissance, cryptography, web security, digital forensics, and reverse engineering.
+Certified in cybersecurity, with internship experience at Networkwalks. I keep sharpening my skills through authorised labs, Linux environments, security challenges, reconnaissance, cryptography, web security, digital forensics, and reverse engineering.
 
 `KALI LINUX` · `OSINT` · `CTF` · `NETWORK SECURITY`
 
@@ -179,7 +179,7 @@ Hands-on learning through authorised labs, Linux environments, security challeng
 
 </div>
 
-My cybersecurity interests span multiple disciplines, from understanding digital attack surfaces to investigating system behaviour and improving security.
+My cybersecurity work spans multiple disciplines, from understanding digital attack surfaces to investigating system behaviour and improving security.
 
 <div align="center">
 
@@ -295,7 +295,7 @@ I'm interested in the engineering behind decentralised applications, smart contr
 
 - Build practical AI applications with local-first capabilities.
 - Strengthen software engineering and system-design skills.
-- Deepen cybersecurity knowledge through authorised labs.
+- Advance my cybersecurity expertise through authorised labs.
 - Explore data science, machine learning, and computer vision.
 - Learn more about blockchain infrastructure and smart-contract security.
 - Contribute to projects that make technical knowledge more accessible.
