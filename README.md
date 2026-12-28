@@ -40,7 +40,7 @@
 <div align="center">
 
 <a href="https://denightsheprdsite.onrender.com/">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:F59E0B,100:EF4444&text=DE_NIGHT_SHEPRD%20(PTY)%20LTD&fontSize=34&fontColor=000000" width="100%" alt="De_Night_Shepherd (Pty) Ltd"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:F59E0B,100:EF4444&text=DE_NIGHT_SHEPHERD%20(PTY)%20LTD&fontSize=34&fontColor=000000" width="100%" alt="De_Night_Shepherd (Pty) Ltd"/>
 </a>
 
 <a href="https://denightsheprdsite.onrender.com/">
