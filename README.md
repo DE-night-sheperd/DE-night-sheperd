@@ -89,7 +89,7 @@
 
 ---
 
-## `01 // WHOAMI`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=00F5FF&vCenter=true&width=700&lines=01+%2F%2F+WHOAMI" alt="01 // WHOAMI"/>
 
 I'm **Excellent Mashego**, **Founder and CEO of De_Night_Sheprd (Pty) Ltd**, a **certified cybersecurity professional**, Data Science student, and self-taught developer. I completed my cybersecurity internship with **Networkwalks**, and I work where software engineering, artificial intelligence, security, and blockchain intersect.
 
@@ -104,7 +104,7 @@ I don't want to limit myself to using technology. I want to understand how it wo
 
 ---
 
-## `02 // FEATURED PROJECTS`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=7C3AED&vCenter=true&width=700&lines=02+%2F%2F+FEATURED+PROJECTS" alt="02 // FEATURED PROJECTS"/>
 
 <div align="center">
 
@@ -170,7 +170,7 @@ Certified in cybersecurity, with internship experience at Networkwalks. I keep s
 
 ---
 
-## `03 // TECH STACK`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=00F5FF&vCenter=true&width=700&lines=03+%2F%2F+TECH+STACK" alt="03 // TECH STACK"/>
 
 <div align="center">
 
@@ -200,7 +200,7 @@ Certified in cybersecurity, with internship experience at Networkwalks. I keep s
 
 ---
 
-## `04 // CYBERSPACE RADAR`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=F43F5E&vCenter=true&width=700&lines=04+%2F%2F+CYBERSPACE+RADAR" alt="04 // CYBERSPACE RADAR"/>
 
 <div align="center">
 
@@ -251,7 +251,7 @@ My cybersecurity work spans multiple disciplines, from understanding digital att
 
 ---
 
-## `05 // BLOCKCHAIN & WEB3`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=7C3AED&vCenter=true&width=700&lines=05+%2F%2F+BLOCKCHAIN+%26+WEB3" alt="05 // BLOCKCHAIN & WEB3"/>
 
 <div align="center">
 
@@ -273,7 +273,7 @@ I'm interested in the engineering behind decentralised applications, smart contr
 
 ---
 
-## `06 // GITHUB TELEMETRY`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=00F5FF&vCenter=true&width=700&lines=06+%2F%2F+GITHUB+TELEMETRY" alt="06 // GITHUB TELEMETRY"/>
 
 <div align="center">
 
@@ -295,7 +295,7 @@ I'm interested in the engineering behind decentralised applications, smart contr
 
 ---
 
-## `07 // LIVE PROFILE METRICS`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=7C3AED&vCenter=true&width=700&lines=07+%2F%2F+LIVE+PROFILE+METRICS" alt="07 // LIVE PROFILE METRICS"/>
 
 <div align="center">
 
@@ -322,7 +322,7 @@ I'm interested in the engineering behind decentralised applications, smart contr
 
 ---
 
-## `08 // CURRENT OBJECTIVES`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=00F5FF&vCenter=true&width=700&lines=08+%2F%2F+CURRENT+OBJECTIVES" alt="08 // CURRENT OBJECTIVES"/>
 
 - Build practical AI applications with local-first capabilities.
 - Strengthen software engineering and system-design skills.
@@ -333,7 +333,7 @@ I'm interested in the engineering behind decentralised applications, smart contr
 
 ---
 
-## `09 // ESTABLISH CONNECTION`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=2000&color=F59E0B&vCenter=true&width=700&lines=09+%2F%2F+ESTABLISH+CONNECTION" alt="09 // ESTABLISH CONNECTION"/>
 
 <div align="center">
 
